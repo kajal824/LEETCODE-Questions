@@ -1,13 +1,19 @@
 class Solution {
     public boolean containsDuplicate(int[] nums) {
-        Arrays.sort(nums);
 
-        for(int i=1 ; i<nums.length; i++ ){
-            if(nums[i]==nums[i-1]){
+        HashMap<Integer, Integer> mp = new HashMap<>();
+
+        for(int num: nums){
+            if(mp.containsKey(num)){
                 return true;
             }
 
+            mp.put(num, 1);
         }
+
+    
+
         return false;
+        
     }
 }
