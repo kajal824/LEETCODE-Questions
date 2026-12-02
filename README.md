@@ -127,6 +127,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0199-binary-tree-right-side-view](https://github.com/kajal824/LEETCODE-Questions/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0200-number-of-islands](https://github.com/kajal824/LEETCODE-Questions/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/kajal824/LEETCODE-Questions/tree/main/0207-course-schedule/) | Medium |
+| [0684-redundant-connection](https://github.com/kajal824/LEETCODE-Questions/tree/main/0684-redundant-connection/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/kajal824/LEETCODE-Questions/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0959-regions-cut-by-slashes](https://github.com/kajal824/LEETCODE-Questions/tree/main/0959-regions-cut-by-slashes/) | Medium |
 | [0994-rotting-oranges](https://github.com/kajal824/LEETCODE-Questions/tree/main/0994-rotting-oranges/) | Medium |
@@ -338,6 +339,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0230-kth-smallest-element-in-a-bst](https://github.com/kajal824/LEETCODE-Questions/tree/main/0230-kth-smallest-element-in-a-bst/) | Medium |
 | [0386-lexicographical-numbers](https://github.com/kajal824/LEETCODE-Questions/tree/main/0386-lexicographical-numbers/) | Medium |
 | [0543-diameter-of-binary-tree](https://github.com/kajal824/LEETCODE-Questions/tree/main/0543-diameter-of-binary-tree/) | Easy |
+| [0684-redundant-connection](https://github.com/kajal824/LEETCODE-Questions/tree/main/0684-redundant-connection/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/kajal824/LEETCODE-Questions/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0959-regions-cut-by-slashes](https://github.com/kajal824/LEETCODE-Questions/tree/main/0959-regions-cut-by-slashes/) | Medium |
 | [1267-count-servers-that-communicate](https://github.com/kajal824/LEETCODE-Questions/tree/main/1267-count-servers-that-communicate/) | Medium |
@@ -555,6 +557,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0200-number-of-islands](https://github.com/kajal824/LEETCODE-Questions/tree/main/0200-number-of-islands/) | Medium |
+| [0684-redundant-connection](https://github.com/kajal824/LEETCODE-Questions/tree/main/0684-redundant-connection/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/kajal824/LEETCODE-Questions/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0959-regions-cut-by-slashes](https://github.com/kajal824/LEETCODE-Questions/tree/main/0959-regions-cut-by-slashes/) | Medium |
 | [0990-satisfiability-of-equality-equations](https://github.com/kajal824/LEETCODE-Questions/tree/main/0990-satisfiability-of-equality-equations/) | Medium |
@@ -595,6 +598,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/kajal824/LEETCODE-Questions/tree/main/0207-course-schedule/) | Medium |
+| [0684-redundant-connection](https://github.com/kajal824/LEETCODE-Questions/tree/main/0684-redundant-connection/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/kajal824/LEETCODE-Questions/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0990-satisfiability-of-equality-equations](https://github.com/kajal824/LEETCODE-Questions/tree/main/0990-satisfiability-of-equality-equations/) | Medium |
 | [0997-find-the-town-judge](https://github.com/kajal824/LEETCODE-Questions/tree/main/0997-find-the-town-judge/) | Easy |
