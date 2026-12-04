@@ -6,13 +6,10 @@ class Solution {
             if(i>mx){
                 return false;
             }
-             if(nums[i] >= (n-1-i)){
-
-                return true;
-            }
+            
            mx = Math.max(mx, i+nums[i]); 
         }
-        return false;
+        return true;
         
     }
 }
