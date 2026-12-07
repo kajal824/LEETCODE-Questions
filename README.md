@@ -17,6 +17,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0047-permutations-ii](https://github.com/kajal824/LEETCODE-Questions/tree/main/0047-permutations-ii/) | Medium |
 | [0051-n-queens](https://github.com/kajal824/LEETCODE-Questions/tree/main/0051-n-queens/) | Hard |
 | [0055-jump-game](https://github.com/kajal824/LEETCODE-Questions/tree/main/0055-jump-game/) | Medium |
+| [0057-insert-interval](https://github.com/kajal824/LEETCODE-Questions/tree/main/0057-insert-interval/) | Medium |
 | [0075-sort-colors](https://github.com/kajal824/LEETCODE-Questions/tree/main/0075-sort-colors/) | Medium |
 | [0079-word-search](https://github.com/kajal824/LEETCODE-Questions/tree/main/0079-word-search/) | Medium |
 | [0088-merge-sorted-array](https://github.com/kajal824/LEETCODE-Questions/tree/main/0088-merge-sorted-array/) | Easy |
