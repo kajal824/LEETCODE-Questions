@@ -68,6 +68,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1979-find-greatest-common-divisor-of-array](https://github.com/kajal824/LEETCODE-Questions/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [1991-find-the-middle-index-in-array](https://github.com/kajal824/LEETCODE-Questions/tree/main/1991-find-the-middle-index-in-array/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/kajal824/LEETCODE-Questions/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
+| [2136-earliest-possible-day-of-full-bloom](https://github.com/kajal824/LEETCODE-Questions/tree/main/2136-earliest-possible-day-of-full-bloom/) | Hard |
 | [2256-minimum-average-difference](https://github.com/kajal824/LEETCODE-Questions/tree/main/2256-minimum-average-difference/) | Medium |
 | [2333-minimum-sum-of-squared-difference](https://github.com/kajal824/LEETCODE-Questions/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/kajal824/LEETCODE-Questions/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
@@ -256,6 +257,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/kajal824/LEETCODE-Questions/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/kajal824/LEETCODE-Questions/tree/main/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
 | [2089-find-target-indices-after-sorting-array](https://github.com/kajal824/LEETCODE-Questions/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
+| [2136-earliest-possible-day-of-full-bloom](https://github.com/kajal824/LEETCODE-Questions/tree/main/2136-earliest-possible-day-of-full-bloom/) | Hard |
 | [2333-minimum-sum-of-squared-difference](https://github.com/kajal824/LEETCODE-Questions/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/kajal824/LEETCODE-Questions/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/kajal824/LEETCODE-Questions/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
@@ -486,6 +488,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1328-break-a-palindrome](https://github.com/kajal824/LEETCODE-Questions/tree/main/1328-break-a-palindrome/) | Medium |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/kajal824/LEETCODE-Questions/tree/main/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/kajal824/LEETCODE-Questions/tree/main/1578-minimum-time-to-make-rope-colorful/) | Medium |
+| [2136-earliest-possible-day-of-full-bloom](https://github.com/kajal824/LEETCODE-Questions/tree/main/2136-earliest-possible-day-of-full-bloom/) | Hard |
 | [2333-minimum-sum-of-squared-difference](https://github.com/kajal824/LEETCODE-Questions/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/kajal824/LEETCODE-Questions/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/kajal824/LEETCODE-Questions/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
