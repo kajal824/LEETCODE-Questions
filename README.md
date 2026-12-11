@@ -71,6 +71,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/kajal824/LEETCODE-Questions/tree/main/2131-longest-palindrome-by-concatenating-two-letter-words/) | Medium |
 | [2136-earliest-possible-day-of-full-bloom](https://github.com/kajal824/LEETCODE-Questions/tree/main/2136-earliest-possible-day-of-full-bloom/) | Hard |
 | [2256-minimum-average-difference](https://github.com/kajal824/LEETCODE-Questions/tree/main/2256-minimum-average-difference/) | Medium |
+| [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/kajal824/LEETCODE-Questions/tree/main/2279-maximum-bags-with-full-capacity-of-rocks/) | Medium |
 | [2333-minimum-sum-of-squared-difference](https://github.com/kajal824/LEETCODE-Questions/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/kajal824/LEETCODE-Questions/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [2778-sum-of-squares-of-special-elements](https://github.com/kajal824/LEETCODE-Questions/tree/main/2778-sum-of-squares-of-special-elements/) | Easy |
@@ -261,6 +262,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/kajal824/LEETCODE-Questions/tree/main/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
 | [2089-find-target-indices-after-sorting-array](https://github.com/kajal824/LEETCODE-Questions/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2136-earliest-possible-day-of-full-bloom](https://github.com/kajal824/LEETCODE-Questions/tree/main/2136-earliest-possible-day-of-full-bloom/) | Hard |
+| [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/kajal824/LEETCODE-Questions/tree/main/2279-maximum-bags-with-full-capacity-of-rocks/) | Medium |
 | [2333-minimum-sum-of-squared-difference](https://github.com/kajal824/LEETCODE-Questions/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/kajal824/LEETCODE-Questions/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/kajal824/LEETCODE-Questions/tree/main/3041-maximize-consecutive-elements-in-an-array-after-modification/) | Hard |
@@ -496,6 +498,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/kajal824/LEETCODE-Questions/tree/main/1578-minimum-time-to-make-rope-colorful/) | Medium |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/kajal824/LEETCODE-Questions/tree/main/2131-longest-palindrome-by-concatenating-two-letter-words/) | Medium |
 | [2136-earliest-possible-day-of-full-bloom](https://github.com/kajal824/LEETCODE-Questions/tree/main/2136-earliest-possible-day-of-full-bloom/) | Hard |
+| [2279-maximum-bags-with-full-capacity-of-rocks](https://github.com/kajal824/LEETCODE-Questions/tree/main/2279-maximum-bags-with-full-capacity-of-rocks/) | Medium |
 | [2333-minimum-sum-of-squared-difference](https://github.com/kajal824/LEETCODE-Questions/tree/main/2333-minimum-sum-of-squared-difference/) | Medium |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/kajal824/LEETCODE-Questions/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/kajal824/LEETCODE-Questions/tree/main/2567-minimum-score-by-changing-two-elements/) | Medium |
