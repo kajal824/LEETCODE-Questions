@@ -316,6 +316,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/kajal824/LEETCODE-Questions/tree/main/1520-maximum-number-of-non-overlapping-substrings/) | Hard |
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/kajal824/LEETCODE-Questions/tree/main/1578-minimum-time-to-make-rope-colorful/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/kajal824/LEETCODE-Questions/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
+| [1844-replace-all-digits-with-characters](https://github.com/kajal824/LEETCODE-Questions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/kajal824/LEETCODE-Questions/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/kajal824/LEETCODE-Questions/tree/main/2131-longest-palindrome-by-concatenating-two-letter-words/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/kajal824/LEETCODE-Questions/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
