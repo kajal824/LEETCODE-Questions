@@ -8,4 +8,3 @@ class Solution {
         return Math.max(p1, Math.max(p2, p3));
     }
 }
-
