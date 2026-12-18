@@ -11,6 +11,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0015-3sum](https://github.com/kajal824/LEETCODE-Questions/tree/main/0015-3sum/) | Medium |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/kajal824/LEETCODE-Questions/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0027-remove-element](https://github.com/kajal824/LEETCODE-Questions/tree/main/0027-remove-element/) | Easy |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/kajal824/LEETCODE-Questions/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0035-search-insert-position](https://github.com/kajal824/LEETCODE-Questions/tree/main/0035-search-insert-position/) | Easy |
 | [0039-combination-sum](https://github.com/kajal824/LEETCODE-Questions/tree/main/0039-combination-sum/) | Medium |
 | [0045-jump-game-ii](https://github.com/kajal824/LEETCODE-Questions/tree/main/0045-jump-game-ii/) | Medium |
@@ -234,6 +235,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/kajal824/LEETCODE-Questions/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
 | [0035-search-insert-position](https://github.com/kajal824/LEETCODE-Questions/tree/main/0035-search-insert-position/) | Easy |
 | [0162-find-peak-element](https://github.com/kajal824/LEETCODE-Questions/tree/main/0162-find-peak-element/) | Medium |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/kajal824/LEETCODE-Questions/tree/main/0167-two-sum-ii-input-array-is-sorted/) | Medium |
