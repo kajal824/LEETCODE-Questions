@@ -69,6 +69,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/kajal824/LEETCODE-Questions/tree/main/1524-number-of-sub-arrays-with-odd-sum/) | Medium |
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/kajal824/LEETCODE-Questions/tree/main/1578-minimum-time-to-make-rope-colorful/) | Medium |
 | [1732-find-the-highest-altitude](https://github.com/kajal824/LEETCODE-Questions/tree/main/1732-find-the-highest-altitude/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/kajal824/LEETCODE-Questions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/kajal824/LEETCODE-Questions/tree/main/1979-find-greatest-common-divisor-of-array/) | Easy |
 | [1991-find-the-middle-index-in-array](https://github.com/kajal824/LEETCODE-Questions/tree/main/1991-find-the-middle-index-in-array/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/kajal824/LEETCODE-Questions/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
@@ -229,6 +230,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0680-valid-palindrome-ii](https://github.com/kajal824/LEETCODE-Questions/tree/main/0680-valid-palindrome-ii/) | Easy |
 | [0876-middle-of-the-linked-list](https://github.com/kajal824/LEETCODE-Questions/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/kajal824/LEETCODE-Questions/tree/main/1385-find-the-distance-value-between-two-arrays/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/kajal824/LEETCODE-Questions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/kajal824/LEETCODE-Questions/tree/main/2472-maximum-number-of-non-overlapping-palindrome-substrings/) | Hard |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/kajal824/LEETCODE-Questions/tree/main/2911-minimum-changes-to-make-k-semi-palindromes/) | Hard |
 | [3884-first-matching-character-from-both-ends](https://github.com/kajal824/LEETCODE-Questions/tree/main/3884-first-matching-character-from-both-ends/) | Easy |
@@ -326,6 +328,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1578-minimum-time-to-make-rope-colorful](https://github.com/kajal824/LEETCODE-Questions/tree/main/1578-minimum-time-to-make-rope-colorful/) | Medium |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/kajal824/LEETCODE-Questions/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/kajal824/LEETCODE-Questions/tree/main/1844-replace-all-digits-with-characters/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/kajal824/LEETCODE-Questions/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/kajal824/LEETCODE-Questions/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2131-longest-palindrome-by-concatenating-two-letter-words](https://github.com/kajal824/LEETCODE-Questions/tree/main/2131-longest-palindrome-by-concatenating-two-letter-words/) | Medium |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/kajal824/LEETCODE-Questions/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
