@@ -174,6 +174,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0202-happy-number](https://github.com/kajal824/LEETCODE-Questions/tree/main/0202-happy-number/) | Easy |
 | [0204-count-primes](https://github.com/kajal824/LEETCODE-Questions/tree/main/0204-count-primes/) | Medium |
 | [0268-missing-number](https://github.com/kajal824/LEETCODE-Questions/tree/main/0268-missing-number/) | Easy |
+| [0319-bulb-switcher](https://github.com/kajal824/LEETCODE-Questions/tree/main/0319-bulb-switcher/) | Medium |
 | [0326-power-of-three](https://github.com/kajal824/LEETCODE-Questions/tree/main/0326-power-of-three/) | Easy |
 | [0342-power-of-four](https://github.com/kajal824/LEETCODE-Questions/tree/main/0342-power-of-four/) | Easy |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/kajal824/LEETCODE-Questions/tree/main/0453-minimum-moves-to-equal-array-elements/) | Medium |
@@ -714,4 +715,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/kajal824/LEETCODE-Questions/tree/main/0207-course-schedule/) | Medium |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0319-bulb-switcher](https://github.com/kajal824/LEETCODE-Questions/tree/main/0319-bulb-switcher/) | Medium |
 <!---LeetCode Topics End-->
