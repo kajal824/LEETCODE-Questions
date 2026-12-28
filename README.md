@@ -40,6 +40,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0283-move-zeroes](https://github.com/kajal824/LEETCODE-Questions/tree/main/0283-move-zeroes/) | Easy |
 | [0287-find-the-duplicate-number](https://github.com/kajal824/LEETCODE-Questions/tree/main/0287-find-the-duplicate-number/) | Medium |
 | [0303-range-sum-query-immutable](https://github.com/kajal824/LEETCODE-Questions/tree/main/0303-range-sum-query-immutable/) | Easy |
+| [0322-coin-change](https://github.com/kajal824/LEETCODE-Questions/tree/main/0322-coin-change/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/kajal824/LEETCODE-Questions/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0410-split-array-largest-sum](https://github.com/kajal824/LEETCODE-Questions/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0435-non-overlapping-intervals](https://github.com/kajal824/LEETCODE-Questions/tree/main/0435-non-overlapping-intervals/) | Medium |
@@ -151,6 +152,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0199-binary-tree-right-side-view](https://github.com/kajal824/LEETCODE-Questions/tree/main/0199-binary-tree-right-side-view/) | Medium |
 | [0200-number-of-islands](https://github.com/kajal824/LEETCODE-Questions/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/kajal824/LEETCODE-Questions/tree/main/0207-course-schedule/) | Medium |
+| [0322-coin-change](https://github.com/kajal824/LEETCODE-Questions/tree/main/0322-coin-change/) | Medium |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/kajal824/LEETCODE-Questions/tree/main/0653-two-sum-iv-input-is-a-bst/) | Easy |
 | [0684-redundant-connection](https://github.com/kajal824/LEETCODE-Questions/tree/main/0684-redundant-connection/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/kajal824/LEETCODE-Questions/tree/main/0785-is-graph-bipartite/) | Medium |
@@ -358,6 +360,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0055-jump-game](https://github.com/kajal824/LEETCODE-Questions/tree/main/0055-jump-game/) | Medium |
 | [0072-edit-distance](https://github.com/kajal824/LEETCODE-Questions/tree/main/0072-edit-distance/) | Medium |
 | [0115-distinct-subsequences](https://github.com/kajal824/LEETCODE-Questions/tree/main/0115-distinct-subsequences/) | Hard |
+| [0322-coin-change](https://github.com/kajal824/LEETCODE-Questions/tree/main/0322-coin-change/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/kajal824/LEETCODE-Questions/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0435-non-overlapping-intervals](https://github.com/kajal824/LEETCODE-Questions/tree/main/0435-non-overlapping-intervals/) | Medium |
 | [0494-target-sum](https://github.com/kajal824/LEETCODE-Questions/tree/main/0494-target-sum/) | Medium |
@@ -664,6 +667,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Knapsack Problem
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0322-coin-change](https://github.com/kajal824/LEETCODE-Questions/tree/main/0322-coin-change/) | Medium |
 | [0494-target-sum](https://github.com/kajal824/LEETCODE-Questions/tree/main/0494-target-sum/) | Medium |
 | [0518-coin-change-ii](https://github.com/kajal824/LEETCODE-Questions/tree/main/0518-coin-change-ii/) | Medium |
 ## 0-1 Knapsack
@@ -681,6 +685,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Complete Knapsack
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0322-coin-change](https://github.com/kajal824/LEETCODE-Questions/tree/main/0322-coin-change/) | Medium |
 | [0518-coin-change-ii](https://github.com/kajal824/LEETCODE-Questions/tree/main/0518-coin-change-ii/) | Medium |
 ## Longest Common Subsequence
 | Problem Name | Difficulty |
